@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>API loading Example</title>
+<style>
+</style>
+</head>
+<body>
+<h1>Recipe Data</h1>
+
+<div id ="box" class = "loading">Loading...</div>
+<script>
+    async function getData() {
+        let box = document.getElementById("box");
+        
+        let response = await fetch("https://www.dummyjson.com/recipe");
+
+        let data = await response.json();
+
+        box.innerHTML = "";
+
+        data.recipes.forEach(function (item) {
+            box.innerHTML += `
+                <div class="card">
+
+                    <img src="${item.image}">
+                    <h2>${item.name}</h2>"
+                    <p>${item.cuisine}</p>
+                    <p>${item.rating</p>
+                </div>
+            `;
+
+        }
+ </script>
+ </body>
+
+</html>

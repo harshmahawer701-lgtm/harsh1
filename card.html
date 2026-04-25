@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Business Card</title>
+
+<style>
+body {
+    background: #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+/* Card Container */
+.card {
+    width: 600px;
+    height: 250px;
+    margin: 100px auto;
+    display: flex;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* Left Side */
+.left {
+    width: 65%;
+    background: white;
+    padding: 20px;
+}
+
+.left h2 {
+    margin: 0;
+    color: #333;
+}
+
+.left h4 {
+    margin: 5px 0 15px;
+    color: #666;
+}
+
+.company {
+    color: #007BFF;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.info {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+/* Right Side */
+.right {
+    width: 35%;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Logo */
+.logo {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+    transform: rotate(45deg);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+}
+</style>
+
+</head>
+<body>
+
+<div class="card">
+
+    <!-- Left Side -->
+    <div class="left">
+        <h2>Rahul Sharma</h2>
+        <h4>Managing Director</h4>
+
+        <div class="company">Creative Solutions Pvt. Ltd.</div>
+
+        <div class="info">📞 +91 98765 43210</div>
+        <div class="info">✉ rahul@email.com</div>
+        <div class="info">📍 123 Business Park, Mumbai</div>
+    </div>
+
+    <!-- Right Side -->
+    <div class="right">
+        <div class="logo"></div>
+    </div>
+
+</div>
+
+</body>
+</html>

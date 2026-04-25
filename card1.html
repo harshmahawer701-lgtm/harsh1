@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Harsh Electricals Card</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1f4037, #99f2c8);
+}
+
+/* Container */
+.container {
+    width: 900px;
+    margin: 50px auto;
+    display: flex;
+    border-radius: 15px;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+/* Left Section */
+.left {
+    width: 50%;
+    padding: 40px;
+    background: rgba(255,255,255,0.9);
+}
+
+/* Logo */
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #1f4037;
+    margin-bottom: 20px;
+}
+
+.logo span {
+    color: #ff9800;
+}
+
+/* Headings */
+.left h1 {
+    font-size: 38px;
+    margin: 10px 0;
+}
+
+.left p {
+    color: #555;
+}
+
+/* List */
+.left ul {
+    margin-top: 20px;
+    padding-left: 20px;
+}
+
+.left ul li {
+    margin: 10px 0;
+    color: #333;
+}
+
+/* Right Section */
+.right {
+    width: 50%;
+    position: relative;
+    background: linear-gradient(135deg, #ff512f, #dd2476);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Badge */
+.badge {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: #00c853;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 50px;
+    font-weight: bold;
+}
+
+/* Cards */
+.card {
+    width: 240px;
+    height: 130px;
+    border-radius: 12px;
+    padding: 15px;
+    position: absolute;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* White Card */
+.white {
+    background: white;
+    color: black;
+}
+
+/* Dark Card */
+.dark {
+    background: #111;
+    color: white;
+}
+
+/* Positions */
+.card1 {
+    top: 70px;
+    left: 80px;
+    transform: rotate(-8deg);
+}
+
+.card2 {
+    top: 150px;
+    left: 130px;
+    transform: rotate(5deg);
+}
+
+.card3 {
+    top: 100px;
+    right: 60px;
+    transform: rotate(10deg);
+}
+
+/* Text */
+.card h3 {
+    margin: 0;
+    font-size: 16px;
+}
+
+.card p {
+    margin: 5px 0;
+    font-size: 12px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- LEFT -->
+    <div class="left">
+
+        <!-- Logo -->
+        <div class="logo">⚡ Harsh <span>Electricals</span></div>
+
+        <h1>Business Cards</h1>
+        <p>Premium modern visiting card design for professionals.</p>
+
+        <ul>
+            <li>High quality print ready</li>
+            <li>Modern stylish design</li>
+            <li>Easy customization</li>
+            <li>Professional layout</li>
+            <li>Includes multiple card styles</li>
+        </ul>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right">
+
+        <div class="badge">NEW</div>
+
+        <div class="card white card1">
+            <h3>Harsh Electricals</h3>
+            <p>Owner: Harsh</p>
+            <p>Electric Services</p>
+        </div>
+
+        <div class="card white card2">
+            <h3>Contact</h3>
+            <p>📞 9876543210</p>
+            <p>📍 Your City</p>
+        </div>
+
+        <div class="card dark card3">
+            <h3>Harsh Electricals</h3>
+            <p>⚡ Power Solutions</p>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

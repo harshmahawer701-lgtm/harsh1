@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Business Card Design</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f2f2f2;
+}
+
+/* Main Section */
+.container {
+    width: 900px;
+    margin: 50px auto;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Left Content */
+.left {
+    width: 50%;
+    padding: 40px;
+}
+
+.left h4 {
+    color: gray;
+    letter-spacing: 1px;
+}
+
+.left h1 {
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+.left ul {
+    margin-top: 20px;
+    padding-left: 20px;
+}
+
+.left ul li {
+    margin: 10px 0;
+    color: #444;
+}
+
+/* Right Design */
+.right {
+    width: 50%;
+    background: linear-gradient(135deg, #ff5f6d, #ff9966);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* NEW Badge */
+.badge {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background: #4CAF50;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+/* Card Style */
+.card {
+    width: 220px;
+    height: 120px;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    position: absolute;
+    font-size: 12px;
+}
+
+/* White Cards */
+.card.white {
+    background: white;
+    color: black;
+}
+
+/* Black Cards */
+.card.black {
+    background: #222;
+    color: white;
+}
+
+/* Positioning Cards */
+.card1 {
+    top: 60px;
+    left: 80px;
+    transform: rotate(-10deg);
+}
+
+.card2 {
+    top: 140px;
+    left: 120px;
+    transform: rotate(5deg);
+}
+
+.card3 {
+    top: 100px;
+    right: 70px;
+    transform: rotate(10deg);
+}
+
+.card h3 {
+    margin: 0;
+    font-size: 14px;
+}
+
+.card p {
+    margin: 5px 0;
+    font-size: 11px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Left Side -->
+    <div class="left">
+        <h4>PRINT</h4>
+        <h1>Business Cards</h1>
+
+        <ul>
+            <li>8.5 x 11, 10 up template</li>
+            <li>Full bleed color option</li>
+            <li>Tic marks for easy cuts</li>
+            <li>Safe zones for content</li>
+            <li><b>Card</b> options included</li>
+            <li><b>All-New</b> Properties</li>
+            <li><b>New</b> starter sample card</li>
+        </ul>
+    </div>
+
+    <!-- Right Side -->
+    <div class="right">
+
+        <div class="badge">NEW</div>
+
+        <div class="card white card1">
+            <h3>ACME</h3>
+            <p>John Doe</p>
+            <p>Designer</p>
+        </div>
+
+        <div class="card white card2">
+            <h3>ACME</h3>
+            <p>Contact Info</p>
+            <p>email@example.com</p>
+        </div>
+
+        <div class="card black card3">
+            <h3>Your Business Here</h3>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
